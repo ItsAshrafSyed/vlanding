@@ -38,7 +38,7 @@ import {
                 fontFamily: "Inter, sans-serif",
               }}
             >
-              <Stars width={"12px"} />
+              {/* <Stars width={"12px"} /> */}
               Introducing
             </Box>
             <Heading
@@ -86,7 +86,7 @@ import {
             <Image
               w={"auto"}
               h={48}
-              as={wallet}
+              // as={wallet}
               alt="Svartifoss Waterfall"
               borderRadius="xl"
               objectFit="cover"
@@ -124,7 +124,7 @@ import {
             <Image
               w={"auto"}
               h={48}
-              as={Widget}
+              // as={Widget}
               alt="Svartifoss Waterfall"
               borderRadius="xl"
               objectFit="cover"
@@ -161,7 +161,7 @@ import {
             <Image
               w={"100px"}
               h={36}
-              as={Dashboard_bg}
+              // as={Dashboard_bg}
               alt="Svartifoss Waterfall"
               borderRadius={"12px"}
               objectFit="cover"
@@ -215,7 +215,7 @@ import {
             <Image
               w={"100px"}
               h={36}
-              as={Dashboard_bg}
+              // as={Dashboard_bg}
               alt="Svartifoss Waterfall"
               borderRadius={"12px"}
               objectFit="cover"
@@ -267,7 +267,7 @@ import {
             <Image
               w={"100px"}
               h={36}
-              as={Dashboard_bg}
+              // as={Dashboard_bg}
               alt="Svartifoss Waterfall"
               borderRadius={"12px"}
               objectFit="cover"
@@ -321,7 +321,7 @@ import {
             <Image
               w={"100px"}
               h={36}
-              as={Dashboard_bg}
+              // as={Dashboard_bg}
               alt="Svartifoss Waterfall"
               borderRadius={"12px"}
               objectFit="cover"
@@ -374,7 +374,7 @@ import {
             <Image
               w={"auto"}
               h={48}
-              as={wallet}
+              // as={wallet}
               alt="Svartifoss Waterfall"
               borderRadius="xl"
               objectFit="cover"
@@ -412,7 +412,7 @@ import {
             <Image
               w={"auto"}
               h={48}
-              as={Widget}
+              // as={Widget}
               alt="Svartifoss Waterfall"
               borderRadius="xl"
               objectFit="cover"

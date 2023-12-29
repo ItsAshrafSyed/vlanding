@@ -6,11 +6,12 @@ import {
   useColorModeValue,
   createIcon,
 } from "@chakra-ui/react";
+import { useRouter } from "next/router";
 import { useState } from "react";
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
-
+  const router = useRouter();
   return (
     <Flex
       width="100%"
@@ -20,15 +21,23 @@ const Navbar: React.FC = () => {
       px={"24px"}
       position={"fixed"}
       blur={"100"}
-      backgroundColor={'rgba(3, 3, 3, 0.88)'}
+      backgroundColor={"rgba(3, 3, 3, 0.88)"}
     >
-      <Flex direction="row">
+      <Flex
+        variant="none"
+        as={Button}
+        direction="row"
+        onClick={() => {
+          router.push("/");
+        }}
+      >
         <Image
           src="https://assets-global.website-files.com/6513bf645e57af66bce2b584/6513ca3f9df878038d297292_Vtopia%20Logo.svg"
           width={"115px"}
           height={"24px"}
         />
       </Flex>
+
       <Flex gap={2} color={"#c4c4c4"}>
         <Button
           variant="none"
@@ -97,7 +106,7 @@ const Navbar: React.FC = () => {
           }}
         >
           Staking Live
-          <Icon bg={"transparent"} as={Arrow} w={"17px"} _loading={"lazy"} />
+          <Icon bg={"transparent"} as={Arrow} w={"17px"}/>
         </Button>
       </Flex>
     </Flex>
