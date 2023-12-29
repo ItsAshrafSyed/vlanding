@@ -9,26 +9,26 @@ const CardComponent: React.FC = () => {
   const rotateToMouse = (e: MouseEvent) => {
     if (!bounds) return;
 
-    const mouseX = e.clientX;
-    const mouseY = e.clientY;
-    const leftX = mouseX - bounds.x;
-    const topY = mouseY - bounds.y;
-    const center = {
-      x: leftX - bounds.width / 2,
-      y: topY - bounds.height / 2,
-    };
-    const distance = Math.sqrt(center.x ** 2 + center.y ** 2);
+    // const mouseX = e.clientX;
+    // const mouseY = e.clientY;
+    // const leftX = mouseX - bounds.x;
+    // const topY = mouseY - bounds.y;
+    // const center = {
+    //   x: leftX - bounds.width / 2,
+    //   y: topY - bounds.height / 2,
+    // };
+    // const distance = Math.sqrt(center.x ** 2 + center.y ** 2);
 
-    const $card = document.querySelector('.card') as HTMLElement;
-    $card.style.transform = `
-      scale3d(1.07, 1.07, 1.07)
-      rotate3d(
-        ${center.y / 100},
-        ${-center.x / 100},
-        0,
-        ${Math.log(distance) * 2}deg
-      )
-    `;
+    // const $card = document.querySelector('.card') as HTMLElement;
+    // $card.style.transform = `
+    //   scale3d(1.07, 1.07, 1.07)
+    //   rotate3d(
+    //     ${center.y / 100},
+    //     ${-center.x / 100},
+    //     0,
+    //     ${Math.log(distance) * 2}deg
+    //   )
+    // `;
 
     // const glow = $card.querySelector('.glow') as HTMLElement;
     // glow.style.backgroundImage = `
@@ -42,27 +42,27 @@ const CardComponent: React.FC = () => {
     // `;
   };
 
-  useEffect(() => {
-    const handleMouseEnter = () => {
-      bounds = document.querySelector('.card')?.getBoundingClientRect() || null;
-      document.addEventListener('mousemove', rotateToMouse);
-    };
+  // useEffect(() => {
+  //   const handleMouseEnter = () => {
+  //     bounds = document.querySelector('.card')?.getBoundingClientRect() || null;
+  //     document.addEventListener('mousemove', rotateToMouse);
+  //   };
 
-    const handleMouseLeave = () => {
-      document.removeEventListener('mousemove', rotateToMouse);
-      const $card = document.querySelector('.card') as HTMLElement;
-      $card.style.transform = '';
-    };
+  //   const handleMouseLeave = () => {
+  //     document.removeEventListener('mousemove', rotateToMouse);
+  //     const $card = document.querySelector('.card') as HTMLElement;
+  //     $card.style.transform = '';
+  //   };
 
-    const $card = document.querySelector('.card') as HTMLElement;
-    $card.addEventListener('mouseenter', handleMouseEnter);
-    $card.addEventListener('mouseleave', handleMouseLeave);
+  //   const $card = document.querySelector('.card') as HTMLElement;
+  //   $card.addEventListener('mouseenter', handleMouseEnter);
+  //   $card.addEventListener('mouseleave', handleMouseLeave);
 
-    return () => {
-      $card.removeEventListener('mouseenter', handleMouseEnter);
-      $card.removeEventListener('mouseleave', handleMouseLeave);
-    };
-  }, []);
+  //   return () => {
+  //     $card.removeEventListener('mouseenter', handleMouseEnter);
+  //     $card.removeEventListener('mouseleave', handleMouseLeave);
+  //   };
+  // }, []);
 
   return (
     <Box>

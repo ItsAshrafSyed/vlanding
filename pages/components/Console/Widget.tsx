@@ -1,6 +1,7 @@
 import React, { forwardRef } from "react";
+import wallet from "./wallet";
 
-export const Widget = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
+const Widget = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
   function Catalsyt(props) {
     return (
       <svg
@@ -235,3 +236,5 @@ export const Widget = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
     );
   }
 );
+
+export default Widget

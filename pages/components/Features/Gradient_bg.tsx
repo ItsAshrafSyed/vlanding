@@ -1,6 +1,6 @@
 import React, { forwardRef } from "react";
 
-export const Gradient = forwardRef<
+const Gradient = forwardRef<
   SVGSVGElement,
   React.SVGProps<SVGSVGElement>
 >(function Catalsyt(props) {
@@ -98,3 +98,6 @@ export const Gradient = forwardRef<
 
   );
 });
+
+
+export default Gradient
