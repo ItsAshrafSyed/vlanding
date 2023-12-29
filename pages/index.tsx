@@ -14,7 +14,7 @@ import CardComponent from "./components/Dashboard";
 import Economies from "./components/Economies";
 import Console from "./components/Console";
 import Features from "./components/Features";
-import { Footer } from "./components/Footer";
+import Footer from "./components/Footer";
 
 const Home = () => {
   return (

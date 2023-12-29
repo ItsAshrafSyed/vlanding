@@ -2,7 +2,7 @@ import Link from "next/link";
 // import Logo from "../icons/Logo";
 import { Image } from "@chakra-ui/react";
 
-export const Footer: React.FC = () => {
+const Footer: React.FC = () => {
   return (
     <div>
       <footer className="flex justify-center pt-2 pb-20 bg-[url('/images/Footer-bg.svg')] mt-[100px]">
@@ -102,3 +102,6 @@ export const Footer: React.FC = () => {
     </div>
   );
 };
+
+
+export default Footer

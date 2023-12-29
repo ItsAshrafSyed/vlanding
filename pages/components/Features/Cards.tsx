@@ -13,7 +13,6 @@ import {
   Tag,
   Flex,
 } from "@chakra-ui/react";
-import Footer from "./Footer";
 
 const Cards: React.FC = () => {
   return (
