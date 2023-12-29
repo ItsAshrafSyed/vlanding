@@ -32,7 +32,7 @@ const Navbar: React.FC = () => {
         }}
       >
         <Image
-          src="https://assets-global.website-files.com/6513bf645e57af66bce2b584/6513ca3f9df878038d297292_Vtopia%20Logo.svg"
+          src="/images/Vtopia_Logo.svg"
           width={"115px"}
           height={"24px"}
           alt="Vtopian Logo"

@@ -1,4 +1,5 @@
 * {
+  background-color: "black";
     box-sizing: border-box;
   }
   
@@ -13,7 +14,7 @@
   body {
     font-family: system-ui, sans-serif;
     perspective: 1500px;
-    background: linear-gradient(white, #efefef);
+    background: black;
   }
   
   .card {
