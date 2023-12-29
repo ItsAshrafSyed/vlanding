@@ -1,7 +1,7 @@
 // src/components/CardComponent.tsx
 
-import React, { useEffect } from 'react';
-import {Box, Image} from "@chakra-ui/react"
+import React, { useEffect } from "react";
+import { Box, Image } from "@chakra-ui/react";
 
 const CardComponent: React.FC = () => {
   let bounds: DOMRect | null = null;
@@ -65,9 +65,16 @@ const CardComponent: React.FC = () => {
   // }, []);
 
   return (
-    <Box>
-    <Image alt={"dashboard image"} src={"../assets/dashboard.png"} />
-  </Box>
+    <Box
+      w={"80%"}
+      display={"flex"}
+      justifyContent={"center"}
+      alignItems={"center"}
+    >
+      <Box mt={"80px"}>
+        <Image alt={"dashboard image"} src={"/images/Hero-Dashboard.png"} />
+      </Box>
+    </Box>
   );
 };
 

@@ -20,7 +20,7 @@ import {
 export default function Economies() {
   return (
     <Box bg={useColorModeValue("gray.100", "gray.700")}>
-      <Container maxW={"full"} py={16} as={Stack} spacing={12}>
+      <Container maxW={"full"} py={16} as={Stack} spacing={12} mt={"50px"}>
         <Stack spacing={0} align={"center"}>
           <Heading fontSize={"18px"} color={"#86868b"} fontWeight={500}>
             Upcoming NFT Economies

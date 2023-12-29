@@ -86,7 +86,7 @@ const Console: React.FC = () => {
           }}
         >
           <Image
-            w={"auto"}
+            w={"full"}
             h={48}
             as={wallet}
             alt="Svartifoss Waterfall"
@@ -95,6 +95,7 @@ const Console: React.FC = () => {
             mx="auto"
             mb={5}
             mt={"-20px"}
+            bg={"transparent"}
           />
           <Flex my="4" alignItems={"center"} gap={1} background={"transparent"}>
             <Heading
