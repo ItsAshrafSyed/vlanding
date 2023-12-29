@@ -19,6 +19,8 @@ const Navbar: React.FC = () => {
       alignItems="center"
       px={"24px"}
       position={"fixed"}
+      blur={"100"}
+      backgroundColor={'rgba(3, 3, 3, 0.88)'}
     >
       <Flex direction="row">
         <Image
@@ -27,7 +29,7 @@ const Navbar: React.FC = () => {
           height={"24px"}
         />
       </Flex>
-      <Flex gap={2}>
+      <Flex gap={2} color={"#c4c4c4"}>
         <Button
           variant="none"
           fontWeight="medium"
@@ -57,6 +59,9 @@ const Navbar: React.FC = () => {
           fontWeight="medium"
           fontSize={"14px"}
           style={{ fontFamily: "Inter, sans-serif" }}
+          onClick={() => {
+            window.open("https://aephia.vtopia.io/", "_blank");
+          }}
         >
           Launchpad
         </Button>
@@ -73,17 +78,22 @@ const Navbar: React.FC = () => {
         <Button
           style={{
             backgroundImage:
-              "radial-gradient(circle farthest-corner at 50% 100%,rgba(245, 245, 247, .28) 8%, #010101)",
+              "radial-gradient(circle farthest-corner at 50% 100%,rgba(25, 25, 27, 0.7) 1%, #000000)",
             border: "1px solid rgba(169, 169, 169, 0.32)",
             borderRadius: "8px",
             fontFamily: "Inter, sans-serif",
           }}
+          // _groupHover={{backgroundImage:"radial-gradient(circle farthest-corner at 50% 100%,rgba(0, 55, 159, 0.28) 8%, #000000)"}}
           gap={"3px"}
           fontSize={"14px"}
           fontWeight={"medium"}
+          textColor={"white"}
           _hover={{
             backgroundImage:
-              "radial-gradient(circle farthest-corner at 50% 100%, rgba(0, 255, 159, .28) 8%, #010101)",
+              "radial-gradient(circle farthest-corner at 50% 100%, rgba(245, 245, 247, .28) 8%, #010101)",
+          }}
+          onClick={() => {
+            window.open("https://vtopia.stakooor.app/", "_blank");
           }}
         >
           Staking Live

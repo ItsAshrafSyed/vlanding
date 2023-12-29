@@ -1,6 +1,7 @@
 // src/components/CardComponent.tsx
 
 import React, { useEffect } from 'react';
+import {Box, Image} from "@chakra-ui/react"
 
 const CardComponent: React.FC = () => {
   let bounds: DOMRect | null = null;
@@ -64,10 +65,9 @@ const CardComponent: React.FC = () => {
   }, []);
 
   return (
-    <div className="card">
-      3D Card
-      {/* <div className="glow" /> */}
-    </div>
+    <Box>
+    <Image alt={"dashboard image"} src={"../assets/dashboard.png"} />
+  </Box>
   );
 };
 

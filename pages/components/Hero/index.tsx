@@ -63,7 +63,11 @@ const Hero: React.FC = () => {
           diverse NFT economies.
         </Text>
         <Button
-          style={{ fontFamily: "Inter, sans-serif" }}
+          style={{ fontFamily: "Inter, sans-serif", 
+          backgroundImage:
+          "linear-gradient(to top, #000000,  #00ff9f, var(#00ff9f))",
+          background: '#0C1F18', boxShadow: '0px 0px 32px rgba(0, 255, 159, 0.16'
+        }}
           mt={"10px"}
           flex={"row"}
           gap={"8px"}
@@ -72,9 +76,10 @@ const Hero: React.FC = () => {
           alignItems={"center"}
           borderRadius={"12px"}
           border={"1px solid rgba(0, 255, 159, 0.16)"}
+          // background={"#00ff9f"}
         >
           <Icon bg={"transparent"} w={"24px"} as={LogoBtn} />
-          <div className="bg-transparent text-[14px] font-medium"> Be a Vtopian</div>
+          <div className="bg-transparent text-[14px] font-medium-500 text-white fotn-inter"> Be a Vtopian</div>
         </Button>
       </Stack>
     </Container>
