@@ -1,6 +1,6 @@
 import React, { forwardRef } from "react";
 
-export const Dashboard_bg = forwardRef<
+const Dashboard_bg = forwardRef<
   SVGSVGElement,
   React.SVGProps<SVGSVGElement>
 >(function Catalsyt(props) {
@@ -37,3 +37,5 @@ export const Dashboard_bg = forwardRef<
     </svg>
   );
 });
+
+export default Dashboard_bg

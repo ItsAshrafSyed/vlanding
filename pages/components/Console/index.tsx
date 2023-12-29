@@ -11,18 +11,20 @@ import {
   Tag,
   Flex,
 } from "@chakra-ui/react";
-import { Gradient } from "./Gradient_bg";
-import { Stars } from "./stars";
+import Gradient from "./Gradient_bg";
+import Stars  from "./stars";
 import { url } from "inspector";
-import { wallet } from "./wallet";
-import { Widget } from "./Widget";
-import { Dashboard_bg } from "./Dashboard_bg";
+import wallet  from "./wallet";
+import  Widget  from "./Widget";
+import  Dashboard_bg  from "./Dashboard_bg";
 
 const Console: React.FC = () => {
   return (
     <Box>
       <Box alignItems={"center"} as="section" mt={"60px"}>
+        <Box display={"flex"} w={"100%"} justifyContent={"center"} alignItems={"center"}>
         <Gradient />
+        </Box>
         <Stack align={"center"}>
           <Box
             className="h-[30px] flex gap-x-1 items-center text-[15px] text-[#86868b]"

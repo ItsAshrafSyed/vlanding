@@ -11,7 +11,7 @@ import {
     Tag,
     Flex,
   } from "@chakra-ui/react";
-  import { Gradient } from "./Gradient_bg";
+  import Gradient from "./Gradient_bg";
 //   import { Stars } from "./stars";
   import { url } from "inspector";
 //   import { wallet } from "./wallet";

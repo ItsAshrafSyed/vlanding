@@ -1,6 +1,6 @@
 import React, { forwardRef } from "react";
 
-export const Stars = forwardRef<
+const Stars = forwardRef<
   SVGSVGElement,
   React.SVGProps<SVGSVGElement>
 >(function Catalsyt(props) {
@@ -27,3 +27,5 @@ export const Stars = forwardRef<
     </svg>
   );
 });
+
+export default Stars
