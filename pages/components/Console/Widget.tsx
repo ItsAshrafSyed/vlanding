@@ -1,5 +1,4 @@
 import React, { forwardRef } from "react";
-import wallet from "./wallet";
 
 const Widget = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
   function Catalsyt(props) {

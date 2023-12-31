@@ -21,7 +21,7 @@ const Cards: React.FC = () => {
         <Image
         bg={"transparent"}
           src="/images/SeraAI.svg"
-          alt="logo"
+          alt="SeraAi Logo"
           width={"36px"}
           height={"44px"}
         />
