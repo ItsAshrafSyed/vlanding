@@ -11,6 +11,7 @@ const Footer: React.FC = () => {
             <div id="about" className="max-w-[340px] w-full bg-transparent">
               <Image  
                 src={"/images/Vtopia_Logo.svg"}
+                alt="Vtopia logo"
                 w={"120px"}
                 bg={"transparent"}
               />
