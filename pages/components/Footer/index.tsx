@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
         <div className="max-w-[1200px] w-full flex  gap-x-[200px] mt-[100px] bg-transparent">
           <div className="flex flex-col gap-[80px] bg-transparent">
             <div id="about" className="max-w-[340px] w-full bg-transparent">
-              <Image
+              <Image  
                 src={"/images/Vtopia_Logo.svg"}
                 w={"120px"}
                 bg={"transparent"}
@@ -18,7 +18,11 @@ const Footer: React.FC = () => {
                 Abridging the NFT Disconnect
               </p>
               <div className="flex items-center bg-transparent mt-3">
-                <Link href="/">
+                <Link
+                  href="https://twitter.com/vtopiaio?s=09"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Image
                     src="/images/Twitter_Logo.svg"
                     width={23}
@@ -29,7 +33,9 @@ const Footer: React.FC = () => {
               </div>
             </div>
             <div className="text-[#86868b] text-[16px] font-500 font-inter bg-transparent">
-              <p className="bg-transparent">Copyright © VTopia 2023 ・ All Rights Reserved</p>
+              <p className="bg-transparent">
+                Copyright © VTopia 2023 ・ All Rights Reserved
+              </p>
             </div>
           </div>
           <div id="links" className="flex flex-row gap-[100px] bg-transparent">
@@ -103,5 +109,4 @@ const Footer: React.FC = () => {
   );
 };
 
-
-export default Footer
+export default Footer;

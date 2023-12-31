@@ -1,12 +1,7 @@
-import React, { forwardRef } from "react";
-
-const wallet = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
-  function Catalsyt(props) {
-    return (
-      <svg
-        width="auto"
-        height="198"
-        viewBox="0 0 190 198"
+ <svg
+        width="200"
+        height="178"
+        viewBox="0 0 190 178"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         
@@ -91,9 +86,3 @@ const wallet = forwardRef<SVGSVGElement, React.SVGProps<SVGSVGElement>>(
           </filter>
         </defs>
       </svg>
-    );
-  }
-);
-
-
-export default wallet;
