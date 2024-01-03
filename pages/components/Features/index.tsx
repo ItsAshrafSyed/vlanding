@@ -10,15 +10,23 @@ import {
   Text,
   Tag,
   Flex,
-  useBreakpointValue
+  useBreakpointValue,
 } from "@chakra-ui/react";
 import Gradient from "./Gradient_bg";
 import { url } from "inspector";
 import Cards from "./Cards";
 
 const Features: React.FC = () => {
-  const headingFontSize = useBreakpointValue({ sm:"36px", md: "36px", lg: "60px" });
-  const contentFontSize = useBreakpointValue({ sm:"14px", lg:"18px"})
+  const headingFontSize = useBreakpointValue({
+    base: "30px",
+    sm: "36px",
+    lg: "60px",
+  });
+  const contentFontSize = useBreakpointValue({
+    base: "16px",
+    sm: "14px",
+    lg: "18px",
+  });
   return (
     <Box>
       <Box alignItems={"center"} as="section" mt={"60px"}>
@@ -30,12 +38,13 @@ const Features: React.FC = () => {
         >
           <Gradient />
         </Box>
-        <Stack align={"center"} gap={""}>
+        <Stack align={"center"}>
           <Heading
             fontSize={headingFontSize}
             color={"#f5f5f7"}
             fontWeight={500}
             style={{ fontFamily: "Inter, sans-serif" }}
+            mx={"16px"}
           >
             Salient Features{" "}
           </Heading>
@@ -44,7 +53,7 @@ const Features: React.FC = () => {
             display={"flex"}
             flexDirection={"column"}
             lineHeight={"-1"}
-            alignItems={"center"} 
+            alignItems={"center"}
             justifyItems={"center"}
           >
             <Text
@@ -52,26 +61,13 @@ const Features: React.FC = () => {
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
-              alignItems={"center"}
+              textAlign={"center"}
+              mx={"16px"}
+              maxW={{base:"70%",lg:"40%"}}
             >
               Unveil a world of innovation with Artificial Intelligence,
-            </Text>
-            <Text
-              fontSize={contentFontSize}
-              color={"#86868b"}
-              fontWeight={500}
-              style={{ fontFamily: "Inter, sans-serif" }}
-            >
-              {" "}
-              blending Omnichain NFT Protocol and Standard to
-            </Text>
-            <Text
-              fontSize={contentFontSize}
-              color={"#86868b"}
-              fontWeight={500}
-              style={{ fontFamily: "Inter, sans-serif" }}
-            >
-              redefine your experience.
+              blending Omnichain NFT Protocol and Standard to redefine your
+              experience.
             </Text>
           </Box>
         </Stack>
