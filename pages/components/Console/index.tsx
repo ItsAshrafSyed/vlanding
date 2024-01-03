@@ -18,11 +18,10 @@ import { url } from "inspector";
 const Console: React.FC = () => { 
   return (
     <Box
-      w={"100%"}
+      // w={"100%"}
       display={"flex"}
       flexDirection={"column"}
       gap={"32px"}
-      alignItems={"center"}
       justifyContent={"center"}
     >
       <Box alignItems={"center"} as="section" mt={"60px"}>
@@ -36,7 +35,7 @@ const Console: React.FC = () => {
         </Box>
         <Stack align={"center"}>
           <Box
-            className="h-[30px] flex gap-x-1 items-center text-[15px] text-[#86868b]"
+            className="h-[30px] flex gap-x-1 items-center text-[12px] sm:text-[14px] text-[#86868b]"
             border={"1px solid rgba(169,169,169,.24)"}
             paddingY={"4px"}
             paddingX={"12px"}
@@ -53,7 +52,7 @@ const Console: React.FC = () => {
             Introducing
           </Box>
           <Heading
-            fontSize={"60px"}
+            fontSize={{base:"30px",sm:"36px",lg:"60px"}}
             color={"#f5f5f7"}
             fontWeight={500}
             style={{ fontFamily: "Inter, sans-serif" }}
@@ -61,30 +60,24 @@ const Console: React.FC = () => {
             The Console
           </Heading>
           <Box
-            display={"flex"}
-            mt={"5px"}
-            flexDirection={"column"}
-            gap={"1px"}
-            justifyContent={"center"}
-            alignItems={"center"}
+              mt={"13px"}
+              display={"flex"}
+              flexDirection={"column"}
+              lineHeight={"-1"}
+              alignItems={"center"}
+              justifyItems={"center"}
           >
             {" "}
             <Text
-              fontSize={"18px"}
+              fontSize={{base:"16px",sm:"14px",lg:"18px"}}
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
-              alignItems={"center"}
+              textAlign={"center"}
+              mx={"16px"}
+              maxW={"65%"}
             >
               Everything you need to discover, trade, analyze NFT
-            </Text>
-            <Text
-              fontSize={"18px"}
-              color={"#86868b"}
-              fontWeight={500}
-              style={{ fontFamily: "Inter, sans-serif" }}
-            >
-              {" "}
               and manage your portfolio..
             </Text>
           </Box>
@@ -183,7 +176,7 @@ const Console: React.FC = () => {
 
         <Box
           display={"flex"}
-          flexDirection={{ sm: "column", lg: "row" }}
+          flexDirection={{ base: "column", lg: "row" }}
           w={{sm:"83.5%", lg:"100%"}}
           h={"auto"}
           alignItems={"center"}

@@ -25,7 +25,7 @@ const Hero: React.FC = () => {
         pt={{ base: 20, md: "96px" }}
       >
         <Box
-          className="h-[30px] flex gap-x-1 items-center text-[15px] text-[#86868b]"
+          className="h-[30px] flex gap-x-1 items-center sm:text-[14px] text-[12px] text-[#86868b]"
           border={"1px solid rgba(169,169,169,.24)"}
           paddingY={"4px"}
           paddingX={"12px"}
@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
           maxW={"760px"}
           fontWeight={500}
           fontStyle={"Inter"}
-          fontSize={{ base: "2xl", sm: "48px", lg: "72px" }}
+          fontSize={{ base: "36px", sm: "48px", lg: "72px" }}
           alignItems={"center"}
           lineHeight={"120%"}
           color={"#f5f5f7"}
@@ -53,14 +53,15 @@ const Hero: React.FC = () => {
           Abridging the NFT <br /> Disconnect
         </Heading>
         <Text
-          fontSize={{ base:"10px", sm: "14px", lg: "18px" }}
+          fontSize={{ base:"16px", sm: "14px", lg: "18px" }}
           color={"#86868b"}
           style={{ fontFamily: "Inter, sans-serif" }}
+          textAlign={"center"}
+          maxW={{sm:"65%",lg:"85%"}}
+          mx={"16px"}
         >
           Navigate the realms of digital assets with unparalleled speed at our{" "}
-          <br />
           modular NFT Marketplace and Aggregator - your express gateway to{" "}
-          <br />
           diverse NFT economies.
         </Text>
         <Button
