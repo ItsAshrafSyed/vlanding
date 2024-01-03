@@ -6,7 +6,7 @@ const Footer: React.FC = () => {
   return (
     <div>
       <footer className="flex justify-center pt-2 pb-20 bg-[url('/images/Footer-bg.svg')] mt-[100px]">
-        <div className="max-w-[1200px] w-full flex  gap-x-[200px] mt-[100px] bg-transparent">
+        <div className="max-w-[1200px] w-full flex justify-between gap-x-[200px] mt-[100px] bg-transparent">
           <div className="flex flex-col gap-[80px] bg-transparent">
             <div id="about" className="max-w-[340px] w-full bg-transparent">
               <Image  
@@ -33,8 +33,8 @@ const Footer: React.FC = () => {
                 </Link>
               </div>
             </div>
-            <div className="text-[#86868b] text-[16px] font-500 font-inter bg-transparent">
-              <p className="bg-transparent">
+            <div className="text-[#86868b] text-[10px] font-500 font-inter bg-transparent">
+              <p className="bg-transparent ">
                 Copyright © VTopia 2023 ・ All Rights Reserved
               </p>
             </div>

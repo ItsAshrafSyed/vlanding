@@ -20,7 +20,7 @@ const Home = () => {
   return (
     <Flex
       width={"full"}
-      height="100vh"
+      // height="100vh"
       direction={"column"}
       backgroundColor={"black"}
     >
@@ -38,7 +38,7 @@ const Home = () => {
       >
         <CardComponent />
       </Box>
-      <Box>
+      <Box h={"100%"}>
         <Economies />
       </Box>
       <Console />
