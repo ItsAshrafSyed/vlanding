@@ -10,17 +10,15 @@ import {
   Text,
   Tag,
   Flex,
+  useBreakpointValue
 } from "@chakra-ui/react";
 import Gradient from "./Gradient_bg";
-//   import { Stars } from "./stars";
 import { url } from "inspector";
 import Cards from "./Cards";
 
-//   import { wallet } from "./wallet";
-//   import { Widget } from "./Widget";
-//   import { Dashboard_bg } from "./Dashboard_bg";
-
 const Features: React.FC = () => {
+  const headingFontSize = useBreakpointValue({ sm:"36px", md: "36px", lg: "60px" });
+  const contentFontSize = useBreakpointValue({ sm:"14px", lg:"18px"})
   return (
     <Box>
       <Box alignItems={"center"} as="section" mt={"60px"}>
@@ -34,7 +32,7 @@ const Features: React.FC = () => {
         </Box>
         <Stack align={"center"} gap={""}>
           <Heading
-            fontSize={"60px"}
+            fontSize={headingFontSize}
             color={"#f5f5f7"}
             fontWeight={500}
             style={{ fontFamily: "Inter, sans-serif" }}
@@ -46,11 +44,11 @@ const Features: React.FC = () => {
             display={"flex"}
             flexDirection={"column"}
             lineHeight={"-1"}
-            alignItems={"center"}
+            alignItems={"center"} 
             justifyItems={"center"}
           >
             <Text
-              fontSize={"18px"}
+              fontSize={contentFontSize}
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
@@ -59,7 +57,7 @@ const Features: React.FC = () => {
               Unveil a world of innovation with Artificial Intelligence,
             </Text>
             <Text
-              fontSize={"18px"}
+              fontSize={contentFontSize}
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
@@ -68,7 +66,7 @@ const Features: React.FC = () => {
               blending Omnichain NFT Protocol and Standard to
             </Text>
             <Text
-              fontSize={"18px"}
+              fontSize={contentFontSize}
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
