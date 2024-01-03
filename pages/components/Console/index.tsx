@@ -90,7 +90,7 @@ const Console: React.FC = () => {
           </Box>
         </Stack>
       </Box>
-      <Center display={"flex"} flexDirection={"column"} gap={"16px"}>
+      <Center mx={"50px"} display={"flex"} flexDirection={"column"} gap={"16px"}>
         <Box
           display={"flex"}
           justifyContent={"center"}
