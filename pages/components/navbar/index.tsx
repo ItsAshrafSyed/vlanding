@@ -15,36 +15,36 @@ const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const router = useRouter();
   const isWideScreen = useBreakpointValue({ base: false, lg: true });
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const handleMenuClick = () => {
+    setMenuOpen(!menuOpen);
+  };
 
   return (
-    <Flex
-      width="100%"
-      h="80px"
-      justifyContent="space-between"
-      alignItems="center"
-      px={"24px"}
-      position={"fixed"}
-      blur={"100"}
-      backgroundColor={"rgba(3, 3, 3, 0.88)"}
-    >
-      <Flex
-        variant="none"
-        as={Button}
-        direction="row"
-        onClick={() => {
-          router.push("/");
-        }}
-      >
-        <Image
-          src="/images/Vtopia_Logo.svg"
-          width={"115px"}
-          height={"24px"}
-          alt="Vtopian Logo"
-        />
-      </Flex>
-      {isWideScreen ? (
-       
-          <Flex gap={2} color={"#c4c4c4"}>
+    <div className="">
+      <nav className="w-full fixed shadow md:flex md:items-center md:justify-between">
+        <div className="h-full p-5 w-full flex justify-between items-center border-b-[1px] border-zinc-900">
+          <Flex
+            variant="none"
+            as={Button}
+            direction="row"
+            onClick={() => {
+              router.push("/");
+            }}
+          >
+            <Image
+              src="/images/Vtopia_Logo.svg"
+              width={"115px"}
+              height={"24px"}
+              alt="Vtopian Logo"
+            />
+          </Flex>
+          <Flex
+            gap={2}
+            color={"#c4c4c4"}
+            display={{ base: "none", lg: "flex" }}
+          >
             <Button
               variant="none"
               fontWeight="medium"
@@ -89,12 +89,56 @@ const Navbar: React.FC = () => {
               About
             </Button>
           </Flex>
-             ) : (
-             <Box></Box>
-            )}
-              {isWideScreen ? (
-    
-          <Flex>
+          <span className="text-3xl cursor-pointer mx-2 lg:hidden block">
+            <Image
+              src="/images/menu.svg"
+              // name={menuOpen ? "close" : "menu"}
+              onClick={handleMenuClick}
+            />
+          </span>
+          <ul
+            className={`lg:flex lg:items-center z-[-9] lg:z-auto lg:static absolute bg-transparent w-full left-0 lg:w-auto md:py-0 lg:pl-0 md:opacity-100 ${
+              menuOpen ? "top-[80px] opacity-100" : "top-[-400px] opacity-0"
+            } transition-all ease-in duration-500`}
+          >
+            <li className="mx-4 p-[24px] md:my-0  bg-[#121212] lg:hidden ">
+              <a
+                href="#"
+                className="p-[20px] text-[#c4c4c4] text-[16px] font-500 duration-400"
+              >
+                Home
+              </a>
+            </li>
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
+              <a
+                href="#"
+                className="p-[20px] text-[#c4c4c4] text-[16px]  duration-400"
+              >
+                Eratainment
+              </a>
+            </li>
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
+              <a
+                href="#"
+                onClick={() => {
+                  window.open("https://aephia.vtopia.io/", "_blank");
+                }}
+                className="p-[20px] text-[#c4c4c4] text-[16px] duration-400"
+              >
+                Launchpad
+              </a>
+            </li>
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
+              <a
+                href="#"
+                onClick={() => {
+                  window.open("https://vtopia.stakooor.app/", "_blank");
+                }}
+                className="w-full p-[20px] text-[#f5f5f7] text-[14px] font-inter hover:text-[#c4c4c4] duration-400"
+              >
+                Staking Live
+              </a>
+            </li>
             <Button
               style={{
                 backgroundImage:
@@ -103,8 +147,8 @@ const Navbar: React.FC = () => {
                 borderRadius: "8px",
                 fontFamily: "Inter, sans-serif",
               }}
-              // _groupHover={{backgroundImage:"radial-gradient(circle farthest-corner at 50% 100%,rgba(0, 55, 159, 0.28) 8%, #000000)"}}
               gap={"3px"}
+              display={{ base: "none", lg: "flex" }}
               fontSize={"14px"}
               fontWeight={"medium"}
               textColor={"white"}
@@ -119,17 +163,11 @@ const Navbar: React.FC = () => {
               Staking Live
               <Image bg={"transparent"} src={"/images/Arrow.svg"} w={"17px"} />
             </Button>
-          </Flex>
-   ) : (
-    <Image
-    src="/images/menu.svg"
-    alt="Hamburger Icon"
-    onClick={() => setIsOpen(!isOpen)}
-    cursor="pointer"
-  />
-  )}
-    </Flex>
-  ); 
+          </ul>
+        </div>
+      </nav>
+    </div>
+  );
 };
 
 export default Navbar;

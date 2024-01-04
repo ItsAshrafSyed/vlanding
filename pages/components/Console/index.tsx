@@ -73,7 +73,7 @@ const Console: React.FC = () => {
               color={"#86868b"}
               fontWeight={500}
               style={{ fontFamily: "Inter, sans-serif" }}
-              textAlign={"center"}
+              textAlign={"center"} 
               mx={"16px"}
               maxW={"65%"}
             >
