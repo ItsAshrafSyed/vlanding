@@ -12,7 +12,9 @@ import { useRouter } from "next/router";
 import { useState } from "react";
 
 const Navbar: React.FC = () => {
+  const [isOpen, setIsOpen] = useState(false);
   const router = useRouter();
+  const isWideScreen = useBreakpointValue({ base: false, lg: true });
   const [menuOpen, setMenuOpen] = useState(false);
 
   const handleMenuClick = () => {
@@ -95,11 +97,11 @@ const Navbar: React.FC = () => {
             />
           </span>
           <ul
-            className={`lg:flex lg:items-center z-[-9] lg:z-auto lg:static absolute bg-transparent w-full left-0 lg:w-auto md:py-0 lg:pl-0 ${
+            className={`lg:flex lg:items-center z-[-9] lg:z-auto lg:static absolute bg-transparent w-full left-0 lg:w-auto md:py-0 lg:pl-0 md:opacity-100 ${
               menuOpen ? "top-[80px] opacity-100" : "top-[-400px] opacity-0"
             } transition-all ease-in duration-500`}
           >
-            <li className="mx-4 p-[24px] my-0  bg-[#121212] lg:hidden">
+            <li className="mx-4 p-[24px] md:my-0  bg-[#121212] lg:hidden ">
               <a
                 href="#"
                 className="p-[20px] text-[#c4c4c4] text-[16px] font-500 duration-400"
@@ -107,7 +109,7 @@ const Navbar: React.FC = () => {
                 Home
               </a>
             </li>
-            <li className="mx-4  p-[24px] my-0 bg-[#121212] lg:hidden ">
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
               <a
                 href="#"
                 className="p-[20px] text-[#c4c4c4] text-[16px]  duration-400"
@@ -115,7 +117,7 @@ const Navbar: React.FC = () => {
                 Eratainment
               </a>
             </li>
-            <li className="mx-4  p-[24px] my-0 bg-[#121212] lg:hidden ">
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
               <a
                 href="#"
                 onClick={() => {
@@ -126,7 +128,7 @@ const Navbar: React.FC = () => {
                 Launchpad
               </a>
             </li>
-            <li className="mx-4  p-[24px] my-0 bg-[#121212] lg:hidden ">
+            <li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
               <a
                 href="#"
                 onClick={() => {
