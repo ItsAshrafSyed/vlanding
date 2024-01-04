@@ -20,6 +20,7 @@ const Navbar: React.FC = () => {
   const handleMenuClick = () => {
     setMenuOpen(!menuOpen);
   };
+  const [isHovered, setIsHovered] = useState(false);
 
   return (
     <div className="">
@@ -141,8 +142,7 @@ const Navbar: React.FC = () => {
             </li>
             <Button
               style={{
-                backgroundImage:
-                  "radial-gradient(circle farthest-corner at 50% 100%,rgba(25, 25, 27, 0.7) 1%, #000000)",
+                backgroundImage: isHovered ?  "radial-gradient(circle farthest-corner at 50% 100%, rgba(0, 80, 55, .99) 8%, #000000)" : "radial-gradient(circle farthest-corner at 50% 100%,rgba(25, 25, 27, 0.7) 1%, #000000)",
                 border: "1px solid rgba(169, 169, 169, 0.32)",
                 borderRadius: "8px",
                 fontFamily: "Inter, sans-serif",
@@ -150,12 +150,10 @@ const Navbar: React.FC = () => {
               gap={"3px"}
               display={{ base: "none", lg: "flex" }}
               fontSize={"14px"}
-              fontWeight={"medium"}
+              fontWeight={"600"}
               textColor={"white"}
-              _hover={{
-                backgroundImage:
-                  "radial-gradient(circle farthest-corner at 50% 100%, rgba(245, 245, 247, .28) 8%, #010101)",
-              }}
+              onMouseEnter={() => setIsHovered(true)}
+              onMouseLeave={() => setIsHovered(false)}
               onClick={() => {
                 window.open("https://vtopia.stakooor.app/", "_blank");
               }}

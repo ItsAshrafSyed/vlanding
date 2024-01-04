@@ -10,11 +10,14 @@ import {
   useColorModeValue,
   createIcon,
   Flex,
+  border,
 } from "@chakra-ui/react";
+import { useState } from 'react';
 import Navbar from "../navbar";
 import { relative } from "path";
 
 const Hero: React.FC = () => {
+  const [isHovered, setIsHovered] = useState(false);
   return (
     <Container maxW={"3xl"}>
       <Stack
@@ -30,7 +33,7 @@ const Hero: React.FC = () => {
           paddingY={"4px"}
           paddingX={"12px"}
           borderRadius={"99px"}
-          style={{
+          style={{ 
             backgroundImage:
               "radial-gradient(circle farthest-corner at 50% 100%,rgba(245, 245, 247, .16), #010101)",
             backdropFilter: "blur(8px)",
@@ -68,12 +71,15 @@ const Hero: React.FC = () => {
           onClick={() => {
             window.open("https://www.tensor.trade/trade/vtopian", "_blank");
           }}
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
           style={{
             fontFamily: "Inter, sans-serif",
             backgroundImage:
               "linear-gradient(to top, #000000,  #00ff9f, var(#00ff9f))",
             background: "#0C1F18",
             boxShadow: "0px 0px 32px rgba(0, 255, 159, 0.16",
+            border: isHovered ? "1px solid rgba(0, 255, 159, 0.32)" : "1px solid rgba(0, 255, 159, 0.16)",
           }}
           mt={"10px"}
           flex={"row"}
@@ -82,8 +88,7 @@ const Hero: React.FC = () => {
           px={"20px"}
           alignItems={"center"}
           borderRadius={"12px"}
-          border={"1px solid rgba(0, 255, 159, 0.16)"}
-          // background={"#00ff9f"}
+          // border={"1px solid rgba(0, 255, 159, 0.16)"}
         >
           <Image bg={"transparent"} w={"24px"} src={"/images/Vtopia Logo Button.svg"} />
           <div className="bg-transparent text-[14px] font-medium-500 text-white fotn-inter">
