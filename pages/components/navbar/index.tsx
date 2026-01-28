@@ -7,20 +7,20 @@ import {
 	useColorModeValue,
 	createIcon,
 	useBreakpointValue,
-} from "@chakra-ui/react";
-import { useRouter } from "next/router";
-import { useState } from "react";
+} from "@chakra-ui/react"
+import { useRouter } from "next/router"
+import { useState } from "react"
 
 const Navbar: React.FC = () => {
-	const [isOpen, setIsOpen] = useState(false);
-	const router = useRouter();
-	const isWideScreen = useBreakpointValue({ base: false, lg: true });
-	const [menuOpen, setMenuOpen] = useState(false);
+	const [isOpen, setIsOpen] = useState(false)
+	const router = useRouter()
+	const isWideScreen = useBreakpointValue({ base: false, lg: true })
+	const [menuOpen, setMenuOpen] = useState(false)
 
 	const handleMenuClick = () => {
-		setMenuOpen(!menuOpen);
-	};
-	const [isHovered, setIsHovered] = useState(false);
+		setMenuOpen(!menuOpen)
+	}
+	const [isHovered, setIsHovered] = useState(false)
 
 	return (
 		<div className="">
@@ -31,9 +31,8 @@ const Navbar: React.FC = () => {
 						as={Button}
 						direction="row"
 						onClick={() => {
-							router.push("/");
-						}}
-					>
+							router.push("/")
+						}}>
 						<Image
 							src="/images/Vtopia_Logo.svg"
 							width={"115px"}
@@ -41,52 +40,40 @@ const Navbar: React.FC = () => {
 							alt="Vtopian Logo"
 						/>
 					</Flex>
-					<Flex
-						gap={2}
-						color={"#c4c4c4"}
-						display={{ base: "none", lg: "flex" }}
-					>
+					<Flex gap={2} color={"#c4c4c4"} display={{ base: "none", lg: "flex" }}>
 						<Button
 							variant="none"
 							fontWeight="medium"
 							fontSize={"14px"}
-							style={{ fontFamily: "Inter, sans-serif" }}
-						>
+							style={{ fontFamily: "Inter, sans-serif" }}>
 							Product
 						</Button>
 						<Button
 							variant="none"
 							fontWeight="medium"
 							fontSize={"14px"}
-							style={{ fontFamily: "Inter, sans-serif" }}
-						>
+							style={{ fontFamily: "Inter, sans-serif" }}>
 							Reward
 						</Button>
 						<Button
 							variant="none"
 							fontWeight="medium"
 							fontSize={"14px"}
-							style={{ fontFamily: "Inter, sans-serif" }}
-						>
+							style={{ fontFamily: "Inter, sans-serif" }}>
 							Eratainment
 						</Button>
 						<Button
 							variant="none"
 							fontWeight="medium"
 							fontSize={"14px"}
-							style={{ fontFamily: "Inter, sans-serif" }}
-							onClick={() => {
-								window.open("https://solmaxxi.vtopia.io/", "_blank");
-							}}
-						>
+							style={{ fontFamily: "Inter, sans-serif" }}>
 							Launchpad
 						</Button>
 						<Button
 							variant="none"
 							fontWeight="medium"
 							fontSize={"14px"}
-							style={{ fontFamily: "Inter, sans-serif" }}
-						>
+							style={{ fontFamily: "Inter, sans-serif" }}>
 							About
 						</Button>
 					</Flex>
@@ -100,21 +87,14 @@ const Navbar: React.FC = () => {
 					<ul
 						className={`lg:flex lg:items-center z-[-9] lg:z-auto lg:static absolute bg-transparent w-full left-0 lg:w-auto md:py-0 lg:pl-0 md:opacity-100 ${
 							menuOpen ? "top-[80px] opacity-100" : "top-[-400px] opacity-0"
-						} transition-all ease-in duration-500`}
-					>
+						} transition-all ease-in duration-500`}>
 						<li className="mx-4 p-[24px] md:my-0  bg-[#121212] lg:hidden ">
-							<a
-								href="#"
-								className="p-[20px] text-[#c4c4c4] text-[16px] font-500 duration-400"
-							>
+							<a href="#" className="p-[20px] text-[#c4c4c4] text-[16px] font-500 duration-400">
 								Home
 							</a>
 						</li>
 						<li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
-							<a
-								href="#"
-								className="p-[20px] text-[#c4c4c4] text-[16px]  duration-400"
-							>
+							<a href="#" className="p-[20px] text-[#c4c4c4] text-[16px]  duration-400">
 								Eratainment
 							</a>
 						</li>
@@ -122,21 +102,16 @@ const Navbar: React.FC = () => {
 							<a
 								href="#"
 								onClick={() => {
-									window.open("https://aephia.vtopia.io/", "_blank");
+									window.open("https://aephia.vtopia.io/", "_blank")
 								}}
-								className="p-[20px] text-[#c4c4c4] text-[16px] duration-400"
-							>
+								className="p-[20px] text-[#c4c4c4] text-[16px] duration-400">
 								Launchpad
 							</a>
 						</li>
 						<li className="mx-4  p-[24px] bg-[#121212] lg:hidden ">
 							<a
 								href="#"
-								onClick={() => {
-									window.open("https://vtopia.stakooor.app/", "_blank");
-								}}
-								className="w-full p-[20px] text-[#f5f5f7] text-[14px] font-inter hover:text-[#c4c4c4] duration-400"
-							>
+								className="w-full p-[20px] text-[#f5f5f7] text-[14px] font-inter hover:text-[#c4c4c4] duration-400">
 								Staking Live
 							</a>
 						</li>
@@ -156,10 +131,6 @@ const Navbar: React.FC = () => {
 							textColor={"white"}
 							onMouseEnter={() => setIsHovered(true)}
 							onMouseLeave={() => setIsHovered(false)}
-							onClick={() => {
-								window.open("https://vtopia.stakooor.app/", "_blank");
-							}}
-						>
 							Staking Live
 							<Image bg={"transparent"} src={"/images/Arrow.svg"} w={"17px"} />
 						</Button>
@@ -167,7 +138,7 @@ const Navbar: React.FC = () => {
 				</div>
 			</nav>
 		</div>
-	);
-};
+	)
+}
 
-export default Navbar;
+export default Navbar
