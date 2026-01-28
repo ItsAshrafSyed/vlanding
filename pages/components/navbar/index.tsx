@@ -130,7 +130,7 @@ const Navbar: React.FC = () => {
 							fontWeight={"600"}
 							textColor={"white"}
 							onMouseEnter={() => setIsHovered(true)}
-							onMouseLeave={() => setIsHovered(false)}
+							onMouseLeave={() => setIsHovered(false)}>
 							Staking Live
 							<Image bg={"transparent"} src={"/images/Arrow.svg"} w={"17px"} />
 						</Button>
